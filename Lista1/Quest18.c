@@ -1,9 +1,9 @@
 #include <stdio.h> 
-//Pedro comprou um saco de ração com peso em quilos. Ele possui dois gatos, para
-//os quais fornece a quantidade de ração em gramas. A quantidade diária de ração
-//fornecida para cada gato é sempre a mesma. Faça um programa que receba o peso
-//do saco de ração e a quantidade de ração fornecida para cada gato, calcule e mostre
-//quanto restará de ração no saco após cinco dias
+//Pedro comprou um saco de raÃ§Ã£o com peso em quilos. Ele possui dois gatos, para
+//os quais fornece a quantidade de raÃ§Ã£o em gramas. A quantidade diÃ¡ria de raÃ§Ã£o
+//fornecida para cada gato Ã© sempre a mesma. FaÃ§a um programa que receba o peso
+//do saco de raÃ§Ã£o e a quantidade de raÃ§Ã£o fornecida para cada gato, calcule e mostre
+//quanto restarÃ¡ de raÃ§Ã£o no saco apÃ³s cinco dias
 
 int main(){
 	float peso_saco_kg, racao_gato_g, consumo_5_dias_kg, quanto_restou_kg;
@@ -15,13 +15,13 @@ int main(){
 	printf("\nDigite o valor correspondente a quantidade em gramas de racao diaria fornecida aos dois gatos: ");
 	scanf("%f", &racao_gato_g);
 	
-	//1- Conversão kg -> g
+	//1- ConversÃ£o kg -> g
 	peso_saco_g = peso_saco_kg * 1000;
 	
-	//2- Quantidade de ração em gramas:
+	//2- Quantidade de raÃ§Ã£o em gramas:
 	consumo_5_dias_kg = (racao_gato_g * 2)* 5;
 	
-	//3 - 
+	//3 - Calcular quanto restou:
 	quanto_restou_kg = peso_saco_g - consumo_5_dias_kg;
 	
 	quanto_restou_kg = quanto_restou_kg / 1000;
